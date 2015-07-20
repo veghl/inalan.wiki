@@ -14,9 +14,9 @@ Examples of algorithm animations created with inalan javascript library can be f
 
 **Classes in the library for creating animations:**  
 * [Stage](https://github.com/veghl/inalan/wiki/Stage) - Every animation must contain one stage, which is linked to an HTML canvas element. Everything the students see during the animation is drawn on the Stage. The control panel is automatically shown on the bottom of every Stage, other elements (VisuVariable, VisuArray, VisuCode, VisuLabel, etc.) should be added to the Stage by the creator of the animation.
-* VisuVariable - Simple variable represented by a column.
-* VisuArray - Array of VisuVariables.
-* VisuCode - Source code shown for the students.
-* VisuLabel - Simple texts, comments.
-* VisuButton - Simple button for advanced creators.
-* VisuScrollbar - Simple scrollbar for advanced creators.
+* [VisuVariable](https://github.com/veghl/inalan/wiki/VisuVariable) - Simple variable represented by a column.
+* [VisuArray](https://github.com/veghl/inalan/wiki/VisuArray) - Array of VisuVariables.
+* [VisuCode](https://github.com/veghl/inalan/wiki/VisuCode) - Source code shown for the students.
+* [VisuLabel](https://github.com/veghl/inalan/wiki/VisuLabel) - Simple texts, comments.
+* [VisuButton](https://github.com/veghl/inalan/wiki/VisuButton) - Simple button for advanced creators.
+* [VisuScrollbar](https://github.com/veghl/inalan/wiki/VisuScrollbar) - Simple scrollbar for advanced creators.
