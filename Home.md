@@ -1,1 +1,1 @@
-Welcome to the inalan wiki!
+## Interactive Algorithm Animations (inalan) JS library
