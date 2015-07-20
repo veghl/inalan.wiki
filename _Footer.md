@@ -1,1 +1,1 @@
-Copyright (c) 2015- Ladislav Vegh, Komarno, Slovakia.
+Copyright (c) 2015- Ladislav Végh, Komárno, Slovakia.
