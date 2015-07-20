@@ -1,1 +1,1 @@
-## Interactive Algorithm Animations (inalan) JS library
+## Interactive Algorithm Animations (inalan) javascript library
