@@ -12,5 +12,5 @@ The main benefits of these animations are:
 * Source code can be added to the animation, where the lines of code can be highlighted as the animation runs.
 * The indexes in the arrays can be shown under the arrays in an easily understandable way.
 
-Structure of classes:
+Structure of classes in library:
 ...
