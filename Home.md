@@ -1,3 +1,16 @@
 ## Interactive Algorithm Animations (inalan) javascript library
 
+This JS library was designed to create simple, interactive algorithm animations.
+
+Examples of algorithm animations created with inalan javascript library can be found here:
+* ...
+* ...
+
+The main benefits of these animations are:
+* They are automatically controlled by Reset, Start/Stop, Previous step, Next step buttons. The creator of animation only needs to define the steps as javascript functions. During this definition, do-while type of loops can be used to repeat some steps.
+* During the animation, the value of the variables and array elements can be changed by students. Red, yellow, and green columns represent these variables and array elements. Students can change their heights by resizing them.
+* Source code can be added to the animation, where the lines of code can be highlighted as the animation runs.
+* The indexes in the arrays can be shown under the arrays in an easily understandable way.
+
 Structure of classes:
+...
