@@ -1,8 +1,8 @@
 ## Interactive Algorithm Animations (inalan) javascript library
 
-**This JS library was designed to create simple, interactive algorithm animations.**
+This JS library was designed to create simple, interactive algorithm animations.
 
-**Examples of algorithm animations created with inalan javascript library can be found here:**
+Examples of algorithm animations created with inalan javascript library can be found here:
 * ...
 * ...
 
