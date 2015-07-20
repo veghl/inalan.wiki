@@ -1,3 +1,1 @@
-## Welcome to the Interactive Algorithm Animations (inalan) wiki!
-
 ...
