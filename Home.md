@@ -13,10 +13,10 @@ Examples of algorithm animations created with inalan javascript library can be f
 * The indexes in the arrays can be shown under the arrays in an easily understandable way.
 
 **Classes in the library for creating animations:**  
-* [Stage](https://github.com/veghl/inalan/wiki/2.1-Stage-class) - Every animation must contain one stage, which is linked to an HTML canvas element. Everything that students see during the animation is drawn on the Stage. The control panel is automatically shown on the bottom of the Stage; other elements (VisuVariable, VisuArray, VisuCode, VisuLabel, etc.) should be added to the Stage by the creator of the animation.
-* [VisuVariable](https://github.com/veghl/inalan/wiki/2.2-VisuVariable-class) - Simple variable represented by a column.
-* [VisuArray](https://github.com/veghl/inalan/wiki/2.3-VisuArray-class) - Array of VisuVariables.
-* [VisuCode](https://github.com/veghl/inalan/wiki/2.4-VisuCode-class) - Source code shown for the students.
-* [VisuLabel](https://github.com/veghl/inalan/wiki/2.5-VisuLabel-class) - Simple texts, comments.
-* [VisuButton](https://github.com/veghl/inalan/wiki/2.6-VisuButton-class) - Button for advanced creators.
-* [VisuScrollbar](https://github.com/veghl/inalan/wiki/2.7-VisuScrollbar-class) - Scrollbar for advanced creators.
+* [Stage](https://github.com/veghl/inalan/wiki/1.1-Stage-class) - Every animation must contain one stage, which is linked to an HTML canvas element. Everything that students see during the animation is drawn on the Stage. The control panel is automatically shown on the bottom of the Stage; other elements (VisuVariable, VisuArray, VisuCode, VisuLabel, etc.) should be added to the Stage by the creator of the animation.
+* [VisuVariable](https://github.com/veghl/inalan/wiki/1.2-VisuVariable-class) - Simple variable represented by a column.
+* [VisuArray](https://github.com/veghl/inalan/wiki/1.3-VisuArray-class) - Array of VisuVariables.
+* [VisuCode](https://github.com/veghl/inalan/wiki/1.4-VisuCode-class) - Source code shown for the students.
+* [VisuLabel](https://github.com/veghl/inalan/wiki/1.5-VisuLabel-class) - Simple texts, comments.
+* [VisuButton](https://github.com/veghl/inalan/wiki/1.6-VisuButton-class) - Button for advanced creators.
+* [VisuScrollbar](https://github.com/veghl/inalan/wiki/1.7-VisuScrollbar-class) - Scrollbar for advanced creators.
