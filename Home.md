@@ -3,8 +3,9 @@
 This javascript library was designed to create simple, interactive algorithm animations.
 
 Examples of algorithm animations created with inalan javascript library can be found here:
-* ...
-* ...
+* [Basic Algorithms](http://anim.ide.sk/basic_algorithms.php)
+* [Sorting Algorithms 1](http://anim.ide.sk/sorting_algorithms_1.php)
+* [Sorting Algorithms 2](http://anim.ide.sk/sorting_algorithms_2.php)
 
 **The main benefits of these animations are:**
 * They are automatically controlled by Reset, Start/Stop, Previous step, Next step buttons. The creator of animation only needs to define the steps as javascript functions. During this definition, do-while type of loops can be used to repeat some steps.
