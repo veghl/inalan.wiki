@@ -19,5 +19,5 @@ Examples of algorithm animations created with inalan javascript library can be f
 * [VisuArray](https://github.com/veghl/inalan/wiki/1.3-VisuArray-class) - Array of VisuVariables.
 * [VisuCode](https://github.com/veghl/inalan/wiki/1.4-VisuCode-class) - Source code or pseudocode shown for the students.
 * [VisuLabel](https://github.com/veghl/inalan/wiki/1.5-VisuLabel-class) - Simple texts, comments.
-* [VisuButton](https://github.com/veghl/inalan/wiki/1.6-VisuButton-class) - Button for advanced creators.
-* [VisuScrollbar](https://github.com/veghl/inalan/wiki/1.7-VisuScrollbar-class) - Scrollbar for advanced creators.
+* [VisuButton](https://github.com/veghl/inalan/wiki/1.6-VisuButton-class) - Button for advanced creators (used in bottom control panel).
+* [VisuScrollbar](https://github.com/veghl/inalan/wiki/1.7-VisuScrollbar-class) - Scrollbar for advanced creators (used in bottom control panel).
