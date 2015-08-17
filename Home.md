@@ -7,7 +7,7 @@ Examples of algorithm animations created with inalan javascript library can be f
 * [Sorting Algorithms 1](http://anim.ide.sk/sorting_algorithms_1.php)
 * [Sorting Algorithms 2](http://anim.ide.sk/sorting_algorithms_2.php)
 
-Examples with their source code can be found in the examples folder of the project.
+The source codes of some examples can be found in the examples folder of the project.
 
 **The main benefits of these animations are:**
 * They are automatically controlled by Reset, Start/Stop, Previous step, Next step buttons. The creator of animation only needs to define the steps as javascript functions. During this definition, do-while type of loops can be used to repeat some steps.
